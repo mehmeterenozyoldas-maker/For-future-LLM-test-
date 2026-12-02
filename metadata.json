@@ -1,0 +1,6 @@
+{
+  "name": "The Pulse of the North",
+  "description": "Interactive 3D Norrland sustainable energy installation with MediaPipe hand-gesture navigation, wind turbine conductor pulsing, and Aurora Borealis shader.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
